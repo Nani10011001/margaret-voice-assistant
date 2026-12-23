@@ -252,8 +252,8 @@ A representative seven-turn test recorded:
 
 | Measurement | Result |
 | --- | ---: |
-| Total tokens | Approximately 9,593 |
-| Median latency | Approximately 1.54 seconds |
+| Total tokens | Approximately 8,618 |
+| Median latency | Approximately 1.48 seconds |
 | Average tokens per turn | Approximately 1,370 |
 | Groq inference cost | Less than $0.01 for the session |
 
