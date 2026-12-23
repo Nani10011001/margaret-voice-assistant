@@ -1,3 +1,10 @@
+#demo vedio
+
+
+https://github.com/user-attachments/assets/e4cf1a94-befe-428a-bb39-e6a8e7884968
+
+
+
 # Margaret — Voice-Based Communication and Dignity Training
 
 Margaret is a voice-first training prototype where a student practises communicating with a fictional 82-year-old care-home resident who has mild memory loss and is reluctant to have a shower.
