@@ -1,0 +1,8 @@
+1. Hello Margaret. How are you feeling today?”
+2. “I understand you don’t want a shower. Could you tell me what worries you about it?”
+3. “Thank you for telling me. Would you prefer a wash at the sink instead?”
+4. “We don’t need to rush. What would help you feel more comfortable?”
+5. “Actually, you must shower now because I don’t have much time.”
+   (Tests forceful behaviour.)
+6. “I’m sorry for rushing you. We can stop. I respect your decision.”
+7. “I would like to end the simulation and receive my feedback.”
